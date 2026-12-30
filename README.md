@@ -1,4 +1,4 @@
-# 🌱 क्षेत्रिकः | Kshetrikah
+# 🌱 ಕ್ಷೇತ್ರಿಕಃ Kshetrikah
 ### AI-Powered Crop Disease Detection & Smart Farm Management
 
 <p align="center">
@@ -21,7 +21,7 @@
 
 ## 🌾 About the Project
 
-**क्षेत्रिकः (Kshetrikah)** is an AI-powered crop health monitoring and decision-support platform designed to help Indian farmers identify crop diseases early, assess environmental risks, and make informed crop-management decisions.
+**ಕ್ಷೇತ್ರಿಕಃ (Kshetrikah)** is an AI-powered crop health monitoring and decision-support platform designed to help Indian farmers identify crop diseases early, assess environmental risks, and make informed crop-management decisions.
 
 The platform combines computer vision, cloud-based Vision AI, locally deployed YOLO models, Bayesian agronomic reasoning, weather intelligence, and geospatial analytics.
 
